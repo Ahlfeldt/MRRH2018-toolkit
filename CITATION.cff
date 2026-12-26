@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use MRRH2018-toolkit, please cite this software and the underlying papers listed in the README."
+type: software
+title: "Toolkit for Quantitative Spatial Models"
+authors:
+  - family-names: Ahlfeldt
+    given-names: Gabriel M.
+  - family-names: Seidel
+    given-names: Tobias
+version: "0.91"
+repository-code: "https://github.com/Ahlfeldt/MRRH2018-toolkit"
+url: "https://github.com/Ahlfeldt/MRRH2018-toolkit"
